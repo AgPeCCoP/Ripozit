@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "zlata\\x64\\Debug\\DDD.obj",
+            "outputs": [
+                "zlata\\x64\\Debug\\DDD.cpp.obj.dt.module.json",
+                "zlata\\x64\\Debug\\DDD.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zlata.vcxproj" Id="4ea57db5-fd1c-4938-be43-192a9c67f233" />
+</Solution>

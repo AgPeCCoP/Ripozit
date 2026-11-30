@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "zlata\\x64\\Debug\\Zadanye10.obj",
+            "outputs": [
+                "zlata\\x64\\Debug\\Zadanye10.cpp.obj.dt.module.json",
+                "zlata\\x64\\Debug\\Zadanye10.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
