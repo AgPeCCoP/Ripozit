@@ -106,17 +106,135 @@ using namespace std;
 //}
 
 
+//int main()
+//{
+//    SetConsoleOutputCP(1251);
+//    SetConsoleCP(1251);
+//
+//    int nit = 0;
+//    int otric = 0;
+//    int polosh = 0;
+//    int ocenki = 1, kolich = 0;
+//    double summa = 0;
+//    int kolKlientov;
+//
+//    cout << "Введите количетсво клиентов: ";
+//    cin >> kolKlientov;
+//    while (ocenki != 0) {
+//        cout << "Введите оценку ";
+//        cin >> ocenki;
+//        if (ocenki == 0) {
+//            break;
+//        }
+//        kolich++;
+//        summa = summa + ocenki;
+//        cout << "Арифмитическое: " << summa / kolich << endl;
+//        if (ocenki > 3) {
+//            polosh++;
+//        }
+//        if (ocenki == 3) {
+//            nit++;
+//        }
+//        if (ocenki <= 2) {
+//            otric++;
+//        }
+//    }
+//}
+
+
+//int main()
+//{
+//    SetConsoleOutputCP(1251);
+//    SetConsoleCP(1251);
+//
+//    int sumaavto;
+//    int skorost;
+//    int narushenia;
+//    int narushnebilo;
+//
+//
+//    cout << "Введите количетсво авто: ";
+//    cin >> sumaavto;
+//
+//    for (int i = 0; i < sumaavto; i++) {
+//        cout << "С какой скоротью едет автомобиль  " << endl;
+//        cin >> skorost;
+//        if (skorost <= 60) {
+//            cout << "Нарушение осутствует " << endl;
+//        }
+//        if (skorost >= 61 && skorost <= 70) {
+//            cout << "Предупрждение " << endl;
+//        }
+//        if (skorost >= 71 && skorost <= 90) {
+//            cout << "Штраф 500 рэ " << endl;
+//        }
+//        if (skorost >= 91 && skorost <= 110) {
+//            cout << "Штраф 1500 рэ " << endl;
+//        }
+//        if (skorost > 110) {
+//            cout << "Штраф 3000 рэ " << endl;
+//        }
+//    }
+//}
+
+
+//int main()
+//{
+//    SetConsoleOutputCP(1251);
+//    SetConsoleCP(1251);
+//
+//    int parol = 0;
+//    int popitka = 0;
+//
+//    while (parol != 4826) {
+//        cout << "Введите пароль: ";
+//        cin >> parol;
+//        if (parol == 4826) {
+//            cout << "Доступ разрешен" << endl;
+//            break;
+//        }
+//
+//        if (parol != 4826) {
+//            cout << "Пароль не подошел " << endl;
+//            popitka++;
+//        }
+//        if (popitka >= 3) {
+//            cout << "Доступ запрщен, аккаунт заблокирован" << endl;
+//            break;
+//        }
+//    }
+//}
+
+
 int main()
 {
     SetConsoleOutputCP(1251);
     SetConsoleCP(1251);
 
-    int ocenki;
-    int kolKlientov;
+    int zariad;
+    int chasiraboty;
+    int reshim;
+    int rashod;
 
-    cout << "Введите количетсво клиентов: ";
-    cin >> kolKlientov;
-    cout << "Введите оценки от 1 до 5: ";
-    cin >> ocenki;
-    while (ocenki != 0) {
-        if ()
+    cout << "Введите заряд: " << endl;
+    cin >> zariad;
+
+    cout << "Введите часы работы: " << endl;
+    cin >> chasiraboty;
+
+    cout << "Введите режим: " << endl;
+    cin >> reshim;
+
+    for (int i = 1; i <= chasiraboty; i++) {
+        if (reshim == 1) {
+            cout << "" << zariad - 12 << endl;
+        }
+        if (reshim == 2) {
+            cout << "" << zariad - 19 << endl;
+        }
+        if (reshim == 3) {
+            cout << "" << zariad - 5 << endl;
+        }
+    }
+}
+
